@@ -5,10 +5,10 @@
 <h1 align="center">Hunters Lab</h1>
 
 <p align="center"><b>Automatización de la generación de imágenes y videos mediante IA para creadores.</b></p>
-<p align="center">Generación y escalado masivo por lotes con <b>Google Flow (Veo 3.1, Omni Flash 1.2, Nano Banana Pro, Nano Banana 2 y Nano Banana 2 Lite)</b>, <b>ChatGPT Imagen (GPT-6 Luna, Sol y Astra)</b> y <b>API Webhook local</b> desde una única aplicación de escritorio para <b>Windows</b> y <b>macOS</b>.</p>
+<p align="center">Generación y escalado masivo por lotes con <b>Google Flow (Veo 3.1, Omni Flash 1.2, Nano Banana 3, Nano Banana Pro, Nano Banana 2 y Nano Banana 2 Lite)</b>, <b>Google Vids</b>, <b>ChatGPT Imagen (GPT-6 Luna, Sol y Astra)</b> y <b>API Webhook local</b> desde una única aplicación de escritorio para <b>Windows</b> y <b>macOS</b>.</p>
 
 <p align="center">
-  <a href="https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab_Setup_v1.3.0.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/DESCARGAR%20WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab_Setup_v1.4.0.exe"><img alt="Descargar para Windows" src="https://img.shields.io/badge/DESCARGAR%20WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
   <a href="https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab-mac-arm64.dmg"><img alt="Descargar para macOS Apple Silicon" src="https://img.shields.io/badge/DESCARGAR%20MACOS-APPLE%20SILICON-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab-mac-intel.dmg"><img alt="Descargar para macOS Intel" src="https://img.shields.io/badge/DESCARGAR%20MACOS-INTEL-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
@@ -34,11 +34,12 @@ Diseñado para quienes generan grandes volúmenes de producción: creadores de c
 
 | Espacio de trabajo | Lo que hace |
 | :--- | :--- |
-| **Flow Imagen** | Conversión masiva por lotes de texto a imagen e imagen a imagen en Google Flow: **Nano Banana Pro**, **Nano Banana 2.1** (con control de razonamiento `low`/`medium`/`high`) y **Nano Banana 2 Lite**. Soporta de 1 a 4 salidas por prompt, 5 relaciones de aspecto (`16:9`, `9:16`, `4:3`, `3:4`, `1:1`), hasta 10 imágenes de referencia y escalado nativo a **1K, 2K y 4K**. |
+| **Flow Imagen** | Conversión masiva por lotes de texto a imagen e imagen a imagen en Google Flow: **Nano Banana 3** (escalado hasta **8K**), **Nano Banana Pro**, **Nano Banana 2.1** (con control de razonamiento `low`/`medium`/`high`) y **Nano Banana 2 Lite**. Soporta de 1 a 4 salidas por prompt, 5 relaciones de aspecto (`16:9`, `9:16`, `4:3`, `3:4`, `1:1`), hasta 10 imágenes de referencia y escalado nativo a **1K, 2K, 4K y 8K**. |
 | **Flow Vídeo — Texto / Fotograma a Vídeo** | Generación de video por lotes con **Omni Flash 1.2** (`3s` a `15s`), **Veo 3.1 Lite**, **Veo 3.1 Lower** y familias Veo. Soporta Texto a Vídeo (T2V), Imagen inicial (I2V), Interpolación Inicial + Final (con emparejamiento automático *Solo imagen inicial*, *1 Inicio - N Fin*, *N Inicio - 1 Fin*, *Cadena* y *Pares*) y escalado nativo a **720p, 1080p y 4K**. |
 | **Flow Vídeo — Ingredientes y Cadena de Escenas** | Coherencia de personajes, objetos y voces mediante ingredientes combinados (incluyendo vídeo de referencia en Omni Flash 1.2), más **Cadena de Escenas** que enlaza automáticamente el último fotograma renderizado de cada clip con el siguiente. |
+| **Google Vids** | Generación masiva de clips por lotes en Google Vids con emparejamiento flexible de fotogramas, duración variable y escalado automático a **1080p** con limpieza integrada de marca de agua. |
 | **ChatGPT Imagen** | Generación de imágenes por lotes con **GPT-6 Luna**, **GPT-6 Sol** y **GPT-6 Astra**, soporte de hasta 15 referencias, 10 relaciones de aspecto, niveles de calidad, modo directo o refinado IA y búsqueda web opcional. |
-| **Servidor API Webhook (Plan ELITE)** | API REST local compatible con el **SDK oficial de OpenAI (`/v1/*`)** y cola asíncrona (`/api/*`) para conectar **n8n**, **Make**, **Zapier**, **Cursor** o tus propios agentes de IA. Incluye control de capacidad en vivo (`/api/accounts`), detención remota (`/api/stop`), espera configurable por plataforma y tope seguro de 5 trabajos por cuenta. Ver **[Guía completa de integración Webhook](WEBHOOK_INTEGRATION.md)**. |
+| **Servidor API Webhook y Conector de Agentes IA (Plan ELITE)** | API REST local compatible con el **SDK oficial de OpenAI (`/v1/*`)** y cola asíncrona (`/api/*`) para conectar **n8n**, **Make**, **Zapier**, **Cursor** o tus propios agentes de IA. Incluye control de capacidad en vivo (`/api/accounts`), detención remota (`/api/stop`), espera configurable por plataforma y tope seguro de 5 trabajos por cuenta. Ver **[Guía completa de integración Webhook](WEBHOOK_INTEGRATION.md)**. |
 | **Limpieza Automática de Marca de Agua y Auto-Fix IA** | Eliminación opcional de marca de agua en imágenes y vídeos (`720p`/`1080p`) y reescritura automática inteligente de prompts rechazados por políticas de contenido preservando tus etiquetas de personaje. |
 | **Biblioteca de Personajes** | Conecta tu carpeta de imágenes de referencia y llama a cualquier personaje directamente en tus prompts con etiquetas de personaje, resaltado en vivo, 30 voces predefinidas y caché inteligente en 2 niveles. |
 | **Multi-Cuenta, 2FA, Proxys y Respaldo ZIP** | Conecta múltiples cuentas (Free, Pro, Ultra y ChatGPT) con rotación inteligente, enfriamiento exponencial anti-saturación, inicio de sesión en lote con 2FA, biblioteca de proxys HTTP/SOCKS5 con coherencia geográfica y respaldo/restauración completa en ZIP. |
@@ -53,7 +54,7 @@ Descarga la última versión desde **[Releases](https://github.com/stev12O/Hunte
 
 | Tu equipo | Descarga Directa | Notas |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (64-bit)** | [**Descargar Windows (.exe)**](https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab_Setup_v1.3.0.exe) | Para cualquier PC con Windows 10 u 11 |
+| **Windows 10 / 11 (64-bit)** | [**Descargar Windows (.exe)**](https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab_Setup_v1.4.0.exe) | Para cualquier PC con Windows 10 u 11 |
 | **Mac con chip Apple (M1 / M2 / M3 / M4)** | [**Descargar macOS ARM (.dmg)**](https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab-mac-arm64.dmg) | Macs con chip Apple Silicon (finales de 2020 en adelante) |
 | **Mac con chip Intel** | [**Descargar macOS Intel (.dmg)**](https://github.com/stev12O/Hunters-Lab/releases/latest/download/HuntersLab-mac-intel.dmg) | Macs con procesador Intel (anteriores a 2020) |
 
@@ -68,7 +69,7 @@ Descarga la última versión desde **[Releases](https://github.com/stev12O/Hunte
 <details open>
 <summary><b>En Windows</b></summary>
 
-1. Abre el instalador descargado **`HuntersLab_Setup_v1.3.0.exe`**.
+1. Abre el instalador descargado **`HuntersLab_Setup_v1.4.0.exe`**.
 2. Si aparece la ventana de Windows SmartScreen (*"Windows protegió su PC"*): haz clic en **Más información** → **Ejecutar de todas formas**. *(La aplicación aún no cuenta con firma comercial de Microsoft, por lo que Windows muestra este aviso preventivo).*
 3. Acepta los permisos de administrador y sigue el asistente de instalación hasta finalizar.
 4. Abre **Hunters Lab** desde el **Menú Inicio** o el acceso directo en tu **Escritorio**.
